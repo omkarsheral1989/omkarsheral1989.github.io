@@ -1,0 +1,1 @@
+function e(e){return/iPhone|iPad|iPod/.test(e.userAgent)?`ios`:/Android/.test(e.userAgent)?`android`:e.platform===`MacIntel`&&(e.maxTouchPoints??0)>1?`ios`:`desktop`}function t(){return navigator.standalone===!0||window.matchMedia(`(display-mode: standalone)`).matches}function n(){return{}}export{n,t as r,e as t};

@@ -1,0 +1,1 @@
+var e=`Pick a type.`,t=`Give it a title.`,n=`Add a picture or PDF.`;function r(e){return`A report can have up to ${e} pages.`}function i(e){return`Keep it to ${e} characters.`}function a(e,t){return`Pick a day from ${e} to ${t}.`}export{i as a,a as i,t as n,r as o,e as r,n as t};

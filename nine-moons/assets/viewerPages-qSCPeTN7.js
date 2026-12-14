@@ -1,0 +1,1 @@
+import{d as e}from"./bumpPhotos-CGBxir6y.js";function t(t){return t.map((t,n)=>({fileId:t.fileId,number:n+1,label:e(t.week)}))}export{t};

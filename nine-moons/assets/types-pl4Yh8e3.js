@@ -1,0 +1,1 @@
+var e=[`weight`,`bump`,`bloodPressure`,`bloodSugar`],t=[`fasting`,`after1h`,`after2h`,`random`],n=[`weight`,`bump`,`systolic`,`diastolic`,`sugarFasting`,`sugarAfter1h`,`sugarAfter2h`,`sugarRandom`];export{t as n,n as r,e as t};

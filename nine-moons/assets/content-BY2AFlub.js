@@ -1,0 +1,1 @@
+var e={secondTrimester:`Second trimester`,thirdTrimester:`Third trimester`,fullTerm:`Full term`,dueDate:`Due date`};export{e as t};

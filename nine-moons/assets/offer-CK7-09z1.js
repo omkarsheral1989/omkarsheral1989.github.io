@@ -1,0 +1,1 @@
+var e=864e5;function t({lastBackupAt:e,now:t,signedIn:n,online:r}){if(!n||!r)return null;if(!e)return{daysAgo:null};let i=t.getTime()-new Date(e).getTime();return i>864e5?{daysAgo:Math.floor(i/864e5)}:null}export{t as n,e as t};

@@ -1,0 +1,1 @@
+var e=[`nausea`,`vomiting`,`fatigue`,`headache`,`cramps`,`spotting`,`backPain`,`swelling`,`heartburn`,`constipation`,`dizziness`,`foodAversion`,`cravings`,`other`];export{e as t};
