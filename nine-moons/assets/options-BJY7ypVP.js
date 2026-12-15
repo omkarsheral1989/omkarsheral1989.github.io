@@ -1,1 +1,0 @@
-import{a as e,i as t,o as n}from"./useDayLog-IEKQJHVe.js";var r=[1,2,3,4,5].map(e=>({value:e,label:t[e],icon:`mood${e}`})),i=[1,2,3].map(t=>({value:t,label:e[t]})),a=[1,2,3].map(e=>({value:e,label:n[e]}));export{i as n,a as r,r as t};
