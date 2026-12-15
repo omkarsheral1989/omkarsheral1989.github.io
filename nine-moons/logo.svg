@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <!-- Placeholder logo (plan.md Q-5): a crescent moon on lavender, kept inside the maskable safe zone. -->
-  <rect width="512" height="512" fill="#7c5cbf"/>
-  <circle cx="256" cy="256" r="120" fill="#fff6e0"/>
-  <circle cx="306" cy="226" r="110" fill="#7c5cbf"/>
-  <circle cx="330" cy="330" r="10" fill="#fff6e0"/>
-  <circle cx="360" cy="290" r="6" fill="#fff6e0"/>
-</svg>
