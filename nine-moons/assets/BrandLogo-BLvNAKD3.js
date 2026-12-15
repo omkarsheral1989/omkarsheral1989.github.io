@@ -1,0 +1,1 @@
+import{B as e,d as t}from"./index-Lt2xDPwI.js";var n=e();function r({size:e=96}){return(0,n.jsx)(`img`,{src:`/nine-moons/logo.svg`,alt:``,width:e,height:e,style:{borderRadius:t.outer,display:`block`}})}export{r as t};
