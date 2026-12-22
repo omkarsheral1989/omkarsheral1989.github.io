@@ -1,0 +1,1 @@
+var e=[`bloodTest`,`ultrasound`,`prescription`,`other`];export{e as t};
