@@ -1,1 +1,0 @@
-import{V as e,f as t}from"./index-fjI04ozc.js";var n=e();function r({size:e=96}){return(0,n.jsx)(`img`,{src:`/nine-moons/pwa-192x192.png`,alt:``,width:e,height:e,style:{borderRadius:t.outer,display:`block`}})}export{r as t};
